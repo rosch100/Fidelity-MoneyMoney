@@ -28,7 +28,7 @@ Unsignierte Plugins: MoneyMoney-**Beta**, Signaturprüfung unter
 Anmeldung per Cookie-Import (direktes Username/Passwort im Plugin ist derzeit
 nicht möglich): Im Browser einloggen, Portfolio-Übersicht öffnen, Cookies mit
 dem MoneyMoney Helper kopieren und als Passwort einfügen (`COOKIE:…`).
-Schritt-für-Schritt: [Hub — Cookie-Import](https://github.com/rosch100/moneymoney-extensions#cookie-import-beta-extensions).
+Schritt-für-Schritt: [Hub — Cookie-Import](https://github.com/rosch100/moneymoney-extensions#cookie-import).
 
 ## Nutzung
 
