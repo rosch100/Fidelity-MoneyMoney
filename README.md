@@ -1,6 +1,6 @@
 # Fidelity — MoneyMoney-Erweiterung
 
-Konten und Umsätze von Fidelity in MoneyMoney.
+Depot, Umsätze und Kontoauszüge von Fidelity in MoneyMoney.
 
 Version: **0.93** (Beta)
 Repository: https://github.com/rosch100/Fidelity-MoneyMoney
@@ -8,10 +8,10 @@ Gemeinsame Infos: https://github.com/rosch100/moneymoney-extensions
 
 ## Installation
 
-Noch nicht auf [moneymoney.app/extensions](https://moneymoney.app/extensions/) —
-Veröffentlichung mit dem nächsten MoneyMoney-Update (Whitelist).
+Website-Download (signiert, Version **0.93**):
+[moneymoney.app/extensions](https://moneymoney.app/extensions/)
 
-Unsignierte Datei:
+Aus diesem Repository (unsigniert, Version **0.93**, neuerer Code, Signatur ausstehend):
 [Fidelity.lua](https://raw.githubusercontent.com/rosch100/Fidelity-MoneyMoney/main/Fidelity.lua)
 
 Datei nach
@@ -40,6 +40,10 @@ Neustart von MoneyMoney ist dann kein neuer Import und kein neuer Login mit
 SMS-Code nötig. Ist die gespeicherte Sitzung gültig, wertet die Erweiterung das
 Passwortfeld nicht aus. Ohne in MoneyMoney gespeichertes Passwort fragt MoneyMoney
 nach einem Neustart trotzdem nach dem Passwort.
+
+Kontostand und Positionen kommen aus dem Portfolio. Umsätze liest die Erweiterung
+seit dem letzten Abruf, höchstens für die letzten 91 Tage. Kontoauszüge stehen
+als PDF über *Konto → Kontoauszüge* bereit.
 
 ## Fehler & Ideen
 
