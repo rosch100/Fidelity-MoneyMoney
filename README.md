@@ -2,7 +2,7 @@
 
 Depot, Umsätze und Kontoauszüge von Fidelity in MoneyMoney.
 
-Version: **0.93** (Beta)
+Version: **0.94** (Beta)
 Repository: https://github.com/rosch100/Fidelity-MoneyMoney
 Gemeinsame Infos: https://github.com/rosch100/moneymoney-extensions
 
@@ -11,7 +11,7 @@ Gemeinsame Infos: https://github.com/rosch100/moneymoney-extensions
 Website-Download (signiert, Version **0.93**):
 [moneymoney.app/extensions](https://moneymoney.app/extensions/)
 
-Aus diesem Repository (unsigniert, Version **0.93**, neuerer Code, Signatur ausstehend):
+Aus diesem Repository (unsigniert, Version **0.94**, Signatur ausstehend):
 [Fidelity.lua](https://raw.githubusercontent.com/rosch100/Fidelity-MoneyMoney/main/Fidelity.lua)
 
 Datei nach
