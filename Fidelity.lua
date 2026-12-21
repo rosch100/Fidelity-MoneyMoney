@@ -1,13 +1,13 @@
 --
 -- Plugin Homepage: https://github.com/rosch100/Fidelity-MoneyMoney
--- Fidelity Investments — MoneyMoney Web Banking Extension (Beta 0.92, Cookie-Import)
+-- Fidelity Investments — MoneyMoney Web Banking Extension (Beta 0.94, Cookie-Import)
 -- https://www.fidelity.com
 -- Dokumentation: README.md (Hub: https://github.com/rosch100/moneymoney-extensions)
 -- API: https://moneymoney.app/api/webbanking/
 --
 
 WebBanking{
-  version     = 0.93,
+  version     = 0.94,
   url         = "https://www.fidelity.com",
   services    = {"Fidelity"},
   description = "Fidelity Investments — Beta (Cookie-Import)"
